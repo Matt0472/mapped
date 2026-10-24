@@ -4,7 +4,7 @@ description: "The new website for Agenxia, a Milan-based wine representation age
 screenshot: "/assets/images/projects/agenxia-screenshot.webp"
 brand_color: "#8b1e2f"
 featured: true
-order: 4
+order: 5
 category: "client work"
 status: "active"
 external_url: "https://agenxia.it/"

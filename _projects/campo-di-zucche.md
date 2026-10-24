@@ -4,7 +4,7 @@ description: "A one-page Halloween landing for a seasonal pumpkin-field experien
 screenshot: "/assets/images/projects/campo-di-zucche-screenshot.webp"
 brand_color: "#c96a2e"
 featured: true
-order: 2
+order: 3
 category: "client work"
 status: "active"
 external_url: "https://campodizucchemilano.it/"

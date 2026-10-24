@@ -4,7 +4,7 @@ description: "The new website for SoftAir Milano, the largest indoor airsoft are
 screenshot: "/assets/images/projects/softair-milano-screenshot.webp"
 brand_color: "#008bb0"
 featured: true
-order: 1
+order: 2
 category: "client work"
 status: "active"
 external_url: "https://softairmilano.it/"
