@@ -4,7 +4,7 @@ description: "A one-page landing for La Lanternata al chiaro di luna, a November
 screenshot: "/assets/images/projects/lanternata-screenshot.webp"
 brand_color: "#b8731c"
 featured: true
-order: 1
+order: 2
 category: "client work"
 status: "active"
 external_url: "https://lanternata.it/"
